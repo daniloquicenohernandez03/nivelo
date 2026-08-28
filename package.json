@@ -1,0 +1,22 @@
+{
+  "name": "mi-plata-nuxt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "@pinia/nuxt": "^0.11.2",
+    "nuxt": "^3.17.5",
+    "pinia": "^3.0.3",
+    "sass": "^1.89.2",
+    "vite-plugin-vuetify": "^2.1.1",
+    "vuetify": "^3.8.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
